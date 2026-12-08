@@ -30,7 +30,7 @@ xkb_symbols "ara-phonetic" {
    key <AD06> {  [     0x10006d2  ,       0x100064E, 0x100064B      ]     }; // added tanween form on level 3 shift
    key <AD07> {  [     0x1000621  ,       0x1000626, 0x1000671      ]     };
    key <AD08> {  [     0x100064A  ,       0x1000650, 0x100064D      ]     }; // edit 1: change farsi yeh to arabic yeh, added tanween form on level 3 shift
-   key <AD09> {  [     0x10006c1  ,       0x10006c3      ]     };
+   key <AD09> {  [     0x1000647  ,       0x1000629      ]     };
    key <AD10> {  [     0x100067e  ,       0x100064f, 0x100064C     ]     }; // added tanween form on level 3 shift
    key <AD11> {  [     0x100005d  ,       0x100007D      ]     };
    key <AD12> {  [     0x100005b  ,       0x100007B      ]     };
